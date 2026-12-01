@@ -1,0 +1,32 @@
+专有软件许可协议（保留所有权利）
+Proprietary Software License (All Rights Reserved)
+
+版权所有 (c) 2026 Zichao-xu。保留所有权利。
+Copyright (c) 2026 Zichao-xu. All rights reserved.
+
+适用范围：本仓库及其发布物中的全部内容，下列「例外」所列部分除外。
+Scope: everything in this repository and its released packages, except the parts listed under "Exceptions".
+
+1. 授权。权利人仅授予你一项有限的、不可转让、不可再许可、可随时撤销的许可：通过权利人发布的官方安装程序，在你自己控制的设备上安装并原样运行本软件，供你自身内部使用。除此之外不授予任何权利，无论明示或默示。
+   Grant. You are granted only a limited, non-transferable, non-sublicensable, revocable license to install the Software through the official installer published by the copyright holder and run it unmodified on devices you control, for your own internal use. No other right is granted, expressly or by implication.
+
+2. 禁止。未经权利人事先书面许可，你不得：(a) 复制本软件或其任何部分，安装运行所必需的自动复制除外；(b) 修改、翻译、改编本软件或据其制作衍生作品；(c) 反编译、反汇编、逆向工程、解密或以其他方式还原发布物，运行所必需的自动解密除外；(d) 出售、出租、出借、分发、公开、再许可或以任何方式向第三方提供本软件或其任何部分；(e) 将本软件或其任何部分用于开发、训练或改进任何产品、服务或机器学习 / 人工智能模型；(f) 移除或更改任何版权、许可声明或标识；(g) 将本软件用于任何违法用途。
+   Restrictions. Without prior written permission you may not: (a) copy the Software or any part of it, except automatic copies necessary to install and run it; (b) modify, translate, adapt or create derivative works; (c) decompile, disassemble, reverse engineer, decrypt or otherwise reconstruct the released packages, except automatic decryption necessary to run them; (d) sell, rent, lend, distribute, publish, sublicense or otherwise make the Software or any part available to any third party; (e) use the Software or any part of it to develop, train or improve any product, service or machine-learning / AI model; (f) remove or alter any copyright, license notice or mark; (g) use the Software for any unlawful purpose.
+
+3. 公开可见不等于授权。本软件的源代码或发布物可以公开获取，这不构成任何许可，不改变本协议的任何条款。
+   Public availability is not a license. That the source or packages can be publicly obtained grants no right and changes nothing in this License.
+
+4. 终止。你违反本协议任何条款，许可即自动终止；终止后你必须立即停止使用并删除本软件的全部副本。权利人保留追究法律责任的权利。
+   Termination. Any breach terminates this License automatically; you must then stop all use and delete all copies. The copyright holder reserves all legal remedies.
+
+5. 无担保、责任限制。本软件按「现状」提供，不附带任何明示或默示担保。在法律允许的最大范围内，权利人对因使用或无法使用本软件造成的任何损失不承担责任。
+   No warranty; limitation of liability. The Software is provided "as is" without warranty of any kind. To the maximum extent permitted by law, the copyright holder is not liable for any damages arising from its use or inability to use it.
+
+6. 适用法律。本协议适用中华人民共和国法律。
+   Governing law. This License is governed by the laws of the People's Republic of China.
+
+例外 / Exceptions
+- 手机 App（device-runtime/android 及其构建出的 APK）含改编自 WeKit（GPL-3.0）的代码，整体按 GPL-3.0 分发，许可见 device-runtime/android/licenses/，第三方说明见 device-runtime/android/THIRD_PARTY.md；其所用 DexKit 为 LGPL-3.0。
+  The Android app (device-runtime/android and the APK built from it) contains code adapted from WeKit (GPL-3.0) and is distributed as a whole under GPL-3.0; see device-runtime/android/licenses/ and THIRD_PARTY.md. DexKit is LGPL-3.0.
+- 随附的第三方组件（frp、scrcpy-server、Vector 等）各自适用其原许可证。
+  Bundled third-party components (frp, scrcpy-server, Vector, etc.) remain under their own licenses.
